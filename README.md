@@ -6,7 +6,11 @@ A customer asks: "Can you ship 50 pieces by 29 January?" The answer depends on s
 
 
 
-https://github.com/user-attachments/assets/26d1c911-01a4-406b-a942-13bec1975439
+
+
+https://github.com/user-attachments/assets/84f61c09-116d-4701-bcbb-ec3a53b29d63
+
+
 
 
 
