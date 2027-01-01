@@ -12,11 +12,20 @@ Measured in this project in December 2026 and January 2027. The price of one Cop
 - The database uses the free offer of Azure SQL. It pauses when the monthly free amount is used up, and a company would normally choose a paid database.
 - The whole Azure and Copilot Studio account, which is also used by other projects, rose by about **EUR 3.50** between 27 and 31 December 2026. That period covers the main part of the build and of the tests. The cost of January was not visible yet.
 
-Example: 50 questions on each of 21 working days are 1,050 questions, or about 2,415 credits and USD 24 a month.
+Prices and licence rules change, so check them with Microsoft before you plan a budget.
 
-Example: 20 orders on each of 21 working days are 420 orders, or about 13,400 credits and USD 134 a month.
+## Estimate for a whole company, EUR per month
 
-The database, Microsoft 365 licences, support and tax are not included. Prices and licence rules change, so check them with Microsoft before you plan a budget.
+| | 20 people | 50 people | 100 people |
+|---|---|---|---|
+| Questions / PDF orders per working day | 10 / 5 | 30 / 10 | 60 / 20 |
+| Questions to the agent | 5 | 14 | 27 |
+| Orders by e-mail | 31 | 63 | 126 |
+| **Running AI cost** | **36** | **77** | **153** |
+
+Assumptions: 21 working days, 2.3 credits per question, 32 credits per order, USD 0.01 per credit, EUR 0.9365 for USD 1. The number of questions and orders is our assumption, so put in your own. The demo video shows these numbers rounded up. Supplier Delay and Morning Overview add less than EUR 1.
+
+**Not included:** Microsoft 365, the database, setup, the connection to a real ERP, support and tax.
 
 ## Reading a PDF is the expensive part
 

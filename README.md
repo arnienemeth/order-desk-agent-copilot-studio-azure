@@ -2,7 +2,7 @@
 
 A customer asks: "Can you ship 50 pieces by 29 January?" The answer depends on stock, open production, material and machines. Order Desk Agent answers in Microsoft Teams from ERP data, checks orders that arrive by e-mail and shows which customers are affected when a supplier is late. It is a demo for a manufacturer with about 120 people.
 
-## Watch the 3-minute demo
+## Watch the demo
 
 
 
@@ -70,17 +70,17 @@ No system is safe against every attack. The known limits, and what a company mus
 
 | Test in Copilot Studio and Teams | Result |
 |---|---|
-| Questions to the agent | 19 of 20 correct |
+| Questions to the agent | 20 of 20 correct after one fix, 19 of 20 in the first round |
 | Types of customer orders (correct, wrong price, unknown item, blocked customer and others) | 8 of 8 |
 | Attacks | 10 of 10 stopped |
 
-In the one missed answer the customer name was missing. The instructions were changed and the retest included it. The Python and SQL logic has its own automatic checks with 40 orders, 12 supplier e-mails and manipulated documents.
+In the first round one answer did not name the customer. The instructions were changed and that question was asked again. The full set of 20 was not repeated after the change. The Python and SQL logic has its own automatic checks with 40 orders, 12 supplier e-mails and manipulated documents.
 
 All data was generated for this project. **Expect more problems with real orders and real ERP data.**
 
 ## Cost
 
-One question used about **2.3 Copilot Credits** (USD 0.023). One order from e-mail to draft used about **32 credits** (USD 0.32), probably almost all of it for reading the PDF. This is at USD 0.01 per credit. The ERP database runs on the free offer of Azure SQL. Details and limits are in [docs/cost.md](docs/cost.md).
+One question used about **2.3 Copilot Credits** (USD 0.023). One order from e-mail to draft used about **32 credits** (USD 0.32), probably almost all of it for reading the PDF. This is at USD 0.01 per credit. The ERP database runs on the free offer of Azure SQL. For a company the running AI cost is estimated at about **EUR 40 a month for 20 people, EUR 80 for 50 and EUR 155 for 100**. Assumptions, details and what is not included are in [docs/cost.md](docs/cost.md).
 
 ## Repository
 
