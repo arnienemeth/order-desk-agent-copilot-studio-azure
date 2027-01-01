@@ -76,7 +76,7 @@ All data was generated for this project. **Expect more problems with real orders
 
 ## Cost
 
-One question used about **2.3 Copilot Credits**, which is USD 0.023 at USD 0.01 per credit. The ERP database runs on the free offer of Azure SQL. Details and limits are in [docs/cost.md](docs/cost.md).
+One question used about **2.3 Copilot Credits** (USD 0.023). One order from e-mail to draft used about **32 credits** (USD 0.32), probably almost all of it for reading the PDF. This is at USD 0.01 per credit. The ERP database runs on the free offer of Azure SQL. Details and limits are in [docs/cost.md](docs/cost.md).
 
 ## Repository
 
