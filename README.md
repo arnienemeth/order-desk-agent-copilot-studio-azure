@@ -2,9 +2,13 @@
 
 A customer asks: "Can you ship 50 pieces by 29 January?" The answer depends on stock, open production, material and machines. Order Desk Agent answers in Microsoft Teams from ERP data, checks orders that arrive by e-mail and shows which customers are affected when a supplier is late. It is a demo for a manufacturer with about 120 people.
 
-[![Watch the 3-minute demo](screenshots/demo-preview.png)](docs/order-desk-agent-demo.mp4)
+## Watch the 3-minute demo
 
-**[Watch the 3-minute demo](docs/order-desk-agent-demo.mp4)** (English captions)
+
+
+https://github.com/user-attachments/assets/26d1c911-01a4-406b-a942-13bec1975439
+
+
 
 ## What it solves
 
