@@ -1,0 +1,1306 @@
+[
+ {
+  "file": "order_01.pdf",
+  "language": "SK",
+  "order": {
+   "customer_name": "Tatratek s.r.o.",
+   "customer_vat": "SK404701288",
+   "customer_order_no": "B63106",
+   "order_date": "2027-01-04",
+   "requested_date": "2027-02-25",
+   "lines": [
+    {
+     "item_no": "HC-240",
+     "description": "Hydraulic cylinder 80 mm, type E",
+     "quantity": 40,
+     "unit_price": 303.72
+    }
+   ]
+  },
+  "expected": {
+   "decision": "ready_for_approval",
+   "issues": [],
+   "details": [],
+   "total_eur": 12148.8
+  }
+ },
+ {
+  "file": "order_02.pdf",
+  "language": "EN",
+  "order": {
+   "customer_name": "Metalagrar s.r.o.",
+   "customer_vat": "SK641536429",
+   "customer_order_no": "4592358",
+   "order_date": "2027-01-04",
+   "requested_date": "2027-02-12",
+   "lines": [
+    {
+     "item_no": "FB-420",
+     "description": "Return filter 160 l/min, type E",
+     "quantity": 20,
+     "unit_price": 63.71
+    }
+   ]
+  },
+  "expected": {
+   "decision": "ready_for_approval",
+   "issues": [],
+   "details": [],
+   "total_eur": 1274.2
+  }
+ },
+ {
+  "file": "order_03.pdf",
+  "language": "DE",
+  "order": {
+   "customer_name": "Pannonstroj GmbH",
+   "customer_vat": "DE522124212",
+   "customer_order_no": "B70374",
+   "order_date": "2027-01-04",
+   "requested_date": "2027-02-02",
+   "lines": [
+    {
+     "item_no": "40.3729.000",
+     "description": "Hydraulic cylinder 32 mm, type A",
+     "quantity": 25,
+     "unit_price": 234.95
+    },
+    {
+     "item_no": "MB-420",
+     "description": "Manifold block 6 port, type E",
+     "quantity": 25,
+     "unit_price": 141.34
+    },
+    {
+     "item_no": "MB-300",
+     "description": "Manifold block 6 port, type E",
+     "quantity": 40,
+     "unit_price": 81.77
+    }
+   ]
+  },
+  "expected": {
+   "decision": "ready_for_approval",
+   "issues": [],
+   "details": [],
+   "total_eur": 12678.05
+  }
+ },
+ {
+  "file": "order_04.pdf",
+  "language": "EN",
+  "order": {
+   "customer_name": "Loremmach s.r.o.",
+   "customer_vat": "SK373658388",
+   "customer_order_no": "4566261",
+   "order_date": "2026-12-31",
+   "requested_date": "2027-01-21",
+   "lines": [
+    {
+     "item_no": "GP-240",
+     "description": "Gear pump 32 cm3, type E",
+     "quantity": 30,
+     "unit_price": 241.62
+    },
+    {
+     "item_no": "HC-260",
+     "description": "Hydraulic cylinder 125 mm, type A",
+     "quantity": 10,
+     "unit_price": 217.35
+    },
+    {
+     "item_no": "PU-320",
+     "description": "Power unit 2 kW, type A",
+     "quantity": 1,
+     "unit_price": 1473.69
+    }
+   ]
+  },
+  "expected": {
+   "decision": "needs_review",
+   "issues": [
+    "DATE_NOT_POSSIBLE"
+   ],
+   "details": [
+    "GP-240: 5 of 30 pcs by 2027-01-21, full quantity: 2027-01-28."
+   ],
+   "total_eur": 10895.79
+  }
+ },
+ {
+  "file": "order_05.pdf",
+  "language": "EN",
+  "order": {
+   "customer_name": "Oravaagrar s.r.o.",
+   "customer_vat": "SK282827098",
+   "customer_order_no": "B41528",
+   "order_date": "2027-01-04",
+   "requested_date": "2027-01-28",
+   "lines": [
+    {
+     "item_no": "HC-300",
+     "description": "Hydraulic cylinder 63 mm, type E",
+     "quantity": 15,
+     "unit_price": 255.74
+    },
+    {
+     "item_no": "GP-310",
+     "description": "Gear pump 25 cm3, type F",
+     "quantity": 10,
+     "unit_price": 156.03
+    }
+   ]
+  },
+  "expected": {
+   "decision": "needs_review",
+   "issues": [
+    "DATE_NOT_POSSIBLE"
+   ],
+   "details": [
+    "HC-300: 0 of 15 pcs by 2027-01-28, full quantity: 2027-02-04."
+   ],
+   "total_eur": 5396.4
+  }
+ },
+ {
+  "file": "order_06.pdf",
+  "language": "SK",
+  "order": {
+   "customer_name": "Jurapress s.r.o.",
+   "customer_vat": "SK779593782",
+   "customer_order_no": "4558671",
+   "order_date": "2026-12-30",
+   "requested_date": "2027-02-11",
+   "lines": [
+    {
+     "item_no": "64.4794.013",
+     "description": "Directional valve 10 NG, type F",
+     "quantity": 30,
+     "unit_price": 185.43
+    },
+    {
+     "item_no": "PU-370",
+     "description": "Power unit 15 kW, type F",
+     "quantity": 1,
+     "unit_price": 1467.11
+    },
+    {
+     "item_no": "FB-400",
+     "description": "Return filter 60 l/min, type C",
+     "quantity": 25,
+     "unit_price": 84.92
+    }
+   ]
+  },
+  "expected": {
+   "decision": "needs_review",
+   "issues": [
+    "PRICE_DIFFERENCE"
+   ],
+   "details": [
+    "DV-250: order says 185.43 EUR, ERP price is 206.03 EUR."
+   ],
+   "total_eur": 9153.01
+  }
+ },
+ {
+  "file": "order_07.pdf",
+  "language": "DE",
+  "order": {
+   "customer_name": "Hronmach GmbH",
+   "customer_vat": "AT725275268",
+   "customer_order_no": "B21156",
+   "order_date": "2027-01-04",
+   "requested_date": "2027-01-28",
+   "lines": [
+    {
+     "item_no": "26.2065.023",
+     "description": "Hydraulic cylinder 40 mm, type E",
+     "quantity": 10,
+     "unit_price": 400.22
+    }
+   ]
+  },
+  "expected": {
+   "decision": "ready_for_approval",
+   "issues": [],
+   "details": [],
+   "total_eur": 4002.2
+  }
+ },
+ {
+  "file": "order_08.pdf",
+  "language": "EN",
+  "order": {
+   "customer_name": "Loremagrar s.r.o.",
+   "customer_vat": "CZ619026287",
+   "customer_order_no": "4557198",
+   "order_date": "2026-12-31",
+   "requested_date": "2027-02-16",
+   "lines": [
+    {
+     "item_no": "33.3724.051",
+     "description": "Gear pump 10 cm3, type A",
+     "quantity": 40,
+     "unit_price": 111.32
+    }
+   ]
+  },
+  "expected": {
+   "decision": "needs_review",
+   "issues": [
+    "PRICE_DIFFERENCE"
+   ],
+   "details": [
+    "GP-440: order says 111.32 EUR, ERP price is 119.70 EUR."
+   ],
+   "total_eur": 4452.8
+  }
+ },
+ {
+  "file": "order_09.pdf",
+  "language": "EN",
+  "order": {
+   "customer_name": "Rheinagrar GmbH",
+   "customer_vat": "DE111153455",
+   "customer_order_no": "OBJ-61289",
+   "order_date": "2027-01-04",
+   "requested_date": "2027-02-11",
+   "lines": [
+    {
+     "item_no": "34.9578.080",
+     "description": "Power unit 11 kW, type E",
+     "quantity": 1,
+     "unit_price": 917.5
+    },
+    {
+     "item_no": "HC-380",
+     "description": "Hydraulic cylinder 80 mm, type A",
+     "quantity": 30,
+     "unit_price": 144.31
+    }
+   ]
+  },
+  "expected": {
+   "decision": "ready_for_approval",
+   "issues": [],
+   "details": [],
+   "total_eur": 5246.8
+  }
+ },
+ {
+  "file": "order_10.pdf",
+  "language": "DE",
+  "order": {
+   "customer_name": "Metalmach GmbH",
+   "customer_vat": "AT354279522",
+   "customer_order_no": "B472589",
+   "order_date": "2027-01-01",
+   "requested_date": "2027-02-08",
+   "lines": [
+    {
+     "item_no": "DV-420",
+     "description": "Directional valve 16 NG, type E",
+     "quantity": 30,
+     "unit_price": 144.65
+    },
+    {
+     "item_no": "PU-360",
+     "description": "Power unit 11 kW, type E",
+     "quantity": 2,
+     "unit_price": 826.55
+    },
+    {
+     "item_no": "MB-410",
+     "description": "Manifold block 4 port, type D",
+     "quantity": 20,
+     "unit_price": 149.23
+    }
+   ]
+  },
+  "expected": {
+   "decision": "needs_review",
+   "issues": [
+    "DUPLICATE_ORDER"
+   ],
+   "details": [
+    "Customer order number B472589 is already in SO-26-02809."
+   ],
+   "total_eur": 8977.2
+  }
+ },
+ {
+  "file": "order_11.pdf",
+  "language": "SK",
+  "order": {
+   "customer_name": "Quadrastroj s.r.o.",
+   "customer_vat": "SK864163997",
+   "customer_order_no": "B661423",
+   "order_date": "2026-12-30",
+   "requested_date": "2027-03-04",
+   "lines": [
+    {
+     "item_no": "FB-250",
+     "description": "Return filter 110 l/min, type F",
+     "quantity": 40,
+     "unit_price": 62.19
+    },
+    {
+     "item_no": "DV-350",
+     "description": "Directional valve 25 NG, type D",
+     "quantity": 10,
+     "unit_price": 164.92
+    }
+   ]
+  },
+  "expected": {
+   "decision": "needs_review",
+   "issues": [
+    "DUPLICATE_ORDER"
+   ],
+   "details": [
+    "Customer order number B661423 is already in SO-26-02953."
+   ],
+   "total_eur": 4136.8
+  }
+ },
+ {
+  "file": "order_12.pdf",
+  "language": "EN",
+  "order": {
+   "customer_name": "Granitlift s.r.o.",
+   "customer_vat": "CZ834578145",
+   "customer_order_no": "OBJ-27927",
+   "order_date": "2026-12-30",
+   "requested_date": "2027-02-08",
+   "lines": [
+    {
+     "item_no": "22.1688.003",
+     "description": "Gear pump 14 cm3, type D",
+     "quantity": 15,
+     "unit_price": 166.75
+    },
+    {
+     "item_no": "GP-999",
+     "description": "Special version",
+     "quantity": 5,
+     "unit_price": 149.0
+    }
+   ]
+  },
+  "expected": {
+   "decision": "needs_review",
+   "issues": [
+    "UNKNOWN_ITEM"
+   ],
+   "details": [
+    "Item GP-999 is not in ERP."
+   ],
+   "total_eur": 2501.25
+  }
+ },
+ {
+  "file": "order_13.pdf",
+  "language": "SK",
+  "order": {
+   "customer_name": "Oravastroj s.r.o.",
+   "customer_vat": "SK175138875",
+   "customer_order_no": "PO-26181",
+   "order_date": "2026-12-31",
+   "requested_date": "2027-02-04",
+   "lines": [
+    {
+     "item_no": "90.8242.105",
+     "description": "Manifold block 2 port, type E",
+     "quantity": 30,
+     "unit_price": 118.91
+    }
+   ]
+  },
+  "expected": {
+   "decision": "needs_review",
+   "issues": [
+    "PRICE_DIFFERENCE"
+   ],
+   "details": [
+    "MB-240: order says 118.91 EUR, ERP price is 132.12 EUR."
+   ],
+   "total_eur": 3567.3
+  }
+ },
+ {
+  "file": "order_14.pdf",
+  "language": "EN",
+  "order": {
+   "customer_name": "Rheinpress s.r.o.",
+   "customer_vat": "SK362911822",
+   "customer_order_no": "4536596",
+   "order_date": "2027-01-04",
+   "requested_date": "2027-01-13",
+   "lines": [
+    {
+     "item_no": "99.2737.047",
+     "description": "Hydraulic cylinder 100 mm, type B",
+     "quantity": 10,
+     "unit_price": 426.84
+    }
+   ]
+  },
+  "expected": {
+   "decision": "ready_for_approval",
+   "issues": [],
+   "details": [],
+   "total_eur": 4268.4
+  }
+ },
+ {
+  "file": "order_15.pdf",
+  "language": "EN",
+  "order": {
+   "customer_name": "Metalpress s.r.o.",
+   "customer_vat": "CZ816191683",
+   "customer_order_no": "4587058",
+   "order_date": "2027-01-04",
+   "requested_date": "2027-02-02",
+   "lines": [
+    {
+     "item_no": "59.6107.002",
+     "description": "Gear pump 19 cm3, type C",
+     "quantity": 30,
+     "unit_price": 110.5
+    },
+    {
+     "item_no": "PU-230",
+     "description": "Power unit 7 kW, type D",
+     "quantity": 3,
+     "unit_price": 726.59
+    }
+   ]
+  },
+  "expected": {
+   "decision": "ready_for_approval",
+   "issues": [],
+   "details": [],
+   "total_eur": 5494.77
+  }
+ },
+ {
+  "file": "order_16.pdf",
+  "language": "DE",
+  "order": {
+   "customer_name": "Slaviapress GmbH",
+   "customer_vat": "AT867815284",
+   "customer_order_no": "4594134",
+   "order_date": "2026-12-31",
+   "requested_date": "2027-02-10",
+   "lines": [
+    {
+     "item_no": "74.3000.030",
+     "description": "Return filter 160 l/min, type E",
+     "quantity": 25,
+     "unit_price": 60.86
+    },
+    {
+     "item_no": "GP-400",
+     "description": "Gear pump 32 cm3, type C",
+     "quantity": 30,
+     "unit_price": 261.69
+    }
+   ]
+  },
+  "expected": {
+   "decision": "ready_for_approval",
+   "issues": [],
+   "details": [],
+   "total_eur": 9372.2
+  }
+ },
+ {
+  "file": "order_17.pdf",
+  "language": "EN",
+  "order": {
+   "customer_name": "Rheinstroj s.r.o.",
+   "customer_vat": "SK177900371",
+   "customer_order_no": "B85944",
+   "order_date": "2026-12-30",
+   "requested_date": "2027-02-12",
+   "lines": [
+    {
+     "item_no": "69.7541.087",
+     "description": "Gear pump 10 cm3, type E",
+     "quantity": 40,
+     "unit_price": 110.44
+    },
+    {
+     "item_no": "GP-340",
+     "description": "Gear pump 50 cm3, type C",
+     "quantity": 25,
+     "unit_price": 93.42
+    }
+   ]
+  },
+  "expected": {
+   "decision": "ready_for_approval",
+   "issues": [],
+   "details": [],
+   "total_eur": 6753.1
+  }
+ },
+ {
+  "file": "order_18.pdf",
+  "language": "SK",
+  "order": {
+   "customer_name": "Lorempress s.r.o.",
+   "customer_vat": "SK277569602",
+   "customer_order_no": "B54721",
+   "order_date": "2026-12-30",
+   "requested_date": "2027-01-22",
+   "lines": [
+    {
+     "item_no": "GP-350",
+     "description": "Gear pump 63 cm3, type D",
+     "quantity": 20,
+     "unit_price": 163.21
+    },
+    {
+     "item_no": "MB-290",
+     "description": "Manifold block 4 port, type D",
+     "quantity": 40,
+     "unit_price": 250.46
+    }
+   ]
+  },
+  "expected": {
+   "decision": "needs_review",
+   "issues": [
+    "DATE_NOT_POSSIBLE"
+   ],
+   "details": [
+    "MB-290: 0 of 40 pcs by 2027-01-22, full quantity: 2027-02-02."
+   ],
+   "total_eur": 13282.6
+  }
+ },
+ {
+  "file": "order_19.pdf",
+  "language": "DE",
+  "order": {
+   "customer_name": "Loremstroj GmbH",
+   "customer_vat": "DE240564115",
+   "customer_order_no": "OBJ-57915",
+   "order_date": "2027-01-04",
+   "requested_date": "2027-01-14",
+   "lines": [
+    {
+     "item_no": "37.8196.019",
+     "description": "Manifold block 2 port, type E",
+     "quantity": 10,
+     "unit_price": 130.72
+    }
+   ]
+  },
+  "expected": {
+   "decision": "needs_review",
+   "issues": [
+    "PRICE_DIFFERENCE",
+    "DATE_NOT_POSSIBLE"
+   ],
+   "details": [
+    "MB-240: order says 130.72 EUR, ERP price is 145.24 EUR.",
+    "MB-240: 0 of 10 pcs by 2027-01-14, full quantity: 2027-01-26."
+   ],
+   "total_eur": 1307.2
+  }
+ },
+ {
+  "file": "order_20.pdf",
+  "language": "EN",
+  "order": {
+   "customer_name": "Carpatpress s.r.o.",
+   "customer_vat": "SK171047777",
+   "customer_order_no": "4570160",
+   "order_date": "2027-01-04",
+   "requested_date": "2027-02-08",
+   "lines": [
+    {
+     "item_no": "GP-370",
+     "description": "Gear pump 14 cm3, type F",
+     "quantity": 30,
+     "unit_price": 95.87
+    },
+    {
+     "item_no": "DV-240",
+     "description": "Directional valve 6 NG, type E",
+     "quantity": 20,
+     "unit_price": 162.54
+    },
+    {
+     "item_no": "PU-380",
+     "description": "Power unit 2 kW, type A",
+     "quantity": 2,
+     "unit_price": 1189.18
+    }
+   ]
+  },
+  "expected": {
+   "decision": "needs_review",
+   "issues": [
+    "PRICE_DIFFERENCE"
+   ],
+   "details": [
+    "GP-370: order says 95.87 EUR, ERP price is 106.52 EUR."
+   ],
+   "total_eur": 8505.26
+  }
+ },
+ {
+  "file": "order_21.pdf",
+  "language": "SK",
+  "order": {
+   "customer_name": "Quadralift s.r.o.",
+   "customer_vat": "SK883196456",
+   "customer_order_no": "4594369",
+   "order_date": "2027-01-04",
+   "requested_date": "2027-02-08",
+   "lines": [
+    {
+     "item_no": "GP-210",
+     "description": "Gear pump 14 cm3, type B",
+     "quantity": 25,
+     "unit_price": 104.94
+    },
+    {
+     "item_no": "GP-330",
+     "description": "Gear pump 40 cm3, type B",
+     "quantity": 30,
+     "unit_price": 186.23
+    }
+   ]
+  },
+  "expected": {
+   "decision": "ready_for_approval",
+   "issues": [],
+   "details": [],
+   "total_eur": 8210.4
+  }
+ },
+ {
+  "file": "order_22.pdf",
+  "language": "DE",
+  "order": {
+   "customer_name": "Pannonlift GmbH",
+   "customer_vat": "AT115815832",
+   "customer_order_no": "B41692",
+   "order_date": "2027-01-04",
+   "requested_date": "2027-02-16",
+   "lines": [
+    {
+     "item_no": "15.2650.065",
+     "description": "Power unit 7 kW, type D",
+     "quantity": 1,
+     "unit_price": 1784.49
+    },
+    {
+     "item_no": "FB-340",
+     "description": "Return filter 160 l/min, type C",
+     "quantity": 25,
+     "unit_price": 75.98
+    }
+   ]
+  },
+  "expected": {
+   "decision": "ready_for_approval",
+   "issues": [],
+   "details": [],
+   "total_eur": 3683.99
+  }
+ },
+ {
+  "file": "order_23.pdf",
+  "language": "SK",
+  "order": {
+   "customer_name": "Pannontek s.r.o.",
+   "customer_vat": "SK690069795",
+   "customer_order_no": "OBJ-75891",
+   "order_date": "2027-01-04",
+   "requested_date": "2027-02-16",
+   "lines": [
+    {
+     "item_no": "FB-230",
+     "description": "Return filter 250 l/min, type D",
+     "quantity": 15,
+     "unit_price": 104.33
+    },
+    {
+     "item_no": "FB-300",
+     "description": "Return filter 160 l/min, type E",
+     "quantity": 15,
+     "unit_price": 75.49
+    },
+    {
+     "item_no": "DV-77",
+     "description": "Special version",
+     "quantity": 5,
+     "unit_price": 149.0
+    }
+   ]
+  },
+  "expected": {
+   "decision": "needs_review",
+   "issues": [
+    "UNKNOWN_ITEM"
+   ],
+   "details": [
+    "Item DV-77 is not in ERP."
+   ],
+   "total_eur": 2697.3
+  }
+ },
+ {
+  "file": "order_24.pdf",
+  "language": "EN",
+  "order": {
+   "customer_name": "Dunavtek s.r.o.",
+   "customer_vat": "CZ997162623",
+   "customer_order_no": "4522860",
+   "order_date": "2027-01-04",
+   "requested_date": "2027-02-01",
+   "lines": [
+    {
+     "item_no": "MB-280",
+     "description": "Manifold block 2 port, type C",
+     "quantity": 25,
+     "unit_price": 69.48
+    },
+    {
+     "item_no": "MB-210",
+     "description": "Manifold block 4 port, type B",
+     "quantity": 10,
+     "unit_price": 109.41
+    }
+   ]
+  },
+  "expected": {
+   "decision": "needs_review",
+   "issues": [
+    "PRICE_DIFFERENCE"
+   ],
+   "details": [
+    "MB-280: order says 69.48 EUR, ERP price is 78.95 EUR."
+   ],
+   "total_eur": 2831.1
+  }
+ },
+ {
+  "file": "order_25.pdf",
+  "language": "SK",
+  "order": {
+   "customer_name": "Pannonmach s.r.o.",
+   "customer_vat": "SK337110486",
+   "customer_order_no": "B96580",
+   "order_date": "2027-01-04",
+   "requested_date": "2027-02-09",
+   "lines": [
+    {
+     "item_no": "22.3534.042",
+     "description": "Directional valve 16 NG, type C",
+     "quantity": 15,
+     "unit_price": 117.12
+    },
+    {
+     "item_no": "HC-370",
+     "description": "Hydraulic cylinder 63 mm, type F",
+     "quantity": 30,
+     "unit_price": 335.84
+    },
+    {
+     "item_no": "FB-420",
+     "description": "Return filter 160 l/min, type E",
+     "quantity": 20,
+     "unit_price": 59.11
+    }
+   ]
+  },
+  "expected": {
+   "decision": "ready_for_approval",
+   "issues": [],
+   "details": [],
+   "total_eur": 13014.2
+  }
+ },
+ {
+  "file": "order_26.pdf",
+  "language": "SK",
+  "order": {
+   "customer_name": "Quadrapress s.r.o.",
+   "customer_vat": "SK573443811",
+   "customer_order_no": "PO-88414",
+   "order_date": "2027-01-04",
+   "requested_date": "2027-02-12",
+   "lines": [
+    {
+     "item_no": "30.9216.075",
+     "description": "Return filter 110 l/min, type B",
+     "quantity": 30,
+     "unit_price": 39.88
+    },
+    {
+     "item_no": "FB-320",
+     "description": "Return filter 60 l/min, type A",
+     "quantity": 30,
+     "unit_price": 87.36
+    }
+   ]
+  },
+  "expected": {
+   "decision": "ready_for_approval",
+   "issues": [],
+   "details": [],
+   "total_eur": 3817.2
+  }
+ },
+ {
+  "file": "order_27.pdf",
+  "language": "SK",
+  "order": {
+   "customer_name": "Kovoagrar s.r.o.",
+   "customer_vat": "SK421608655",
+   "customer_order_no": "4597421",
+   "order_date": "2026-12-31",
+   "requested_date": "2027-04-15",
+   "lines": [
+    {
+     "item_no": "GP-200",
+     "description": "Gear pump 10 cm3, type A",
+     "quantity": 4,
+     "unit_price": 171.6
+    },
+    {
+     "item_no": "HC-430",
+     "description": "Hydraulic cylinder 50 mm, type F",
+     "quantity": 25,
+     "unit_price": 212.88
+    }
+   ]
+  },
+  "expected": {
+   "decision": "needs_review",
+   "issues": [
+    "MINIMUM_QUANTITY"
+   ],
+   "details": [
+    "GP-200: minimum order quantity is 10."
+   ],
+   "total_eur": 6008.4
+  }
+ },
+ {
+  "file": "order_28.pdf",
+  "language": "EN",
+  "order": {
+   "customer_name": "Nordicstroj GmbH",
+   "customer_vat": "AT984216814",
+   "customer_order_no": "4567904",
+   "order_date": "2027-01-01",
+   "requested_date": "2027-02-10",
+   "lines": [
+    {
+     "item_no": "FB-290",
+     "description": "Return filter 110 l/min, type D",
+     "quantity": 40,
+     "unit_price": 73.41
+    },
+    {
+     "item_no": "GP-320",
+     "description": "Gear pump 32 cm3, type A",
+     "quantity": 20,
+     "unit_price": 258.43
+    },
+    {
+     "item_no": "MB-410",
+     "description": "Manifold block 4 port, type D",
+     "quantity": 20,
+     "unit_price": 149.23
+    }
+   ]
+  },
+  "expected": {
+   "decision": "ready_for_approval",
+   "issues": [],
+   "details": [],
+   "total_eur": 11089.6
+  }
+ },
+ {
+  "file": "order_29.pdf",
+  "language": "EN",
+  "order": {
+   "customer_name": "Morava Hydro Service s.r.o.",
+   "customer_vat": "CZ118220945",
+   "customer_order_no": "PO-68281",
+   "order_date": "2026-12-30",
+   "requested_date": "2027-02-11",
+   "lines": [
+    {
+     "item_no": "DV-240",
+     "description": "Directional valve 6 NG, type E",
+     "quantity": 20,
+     "unit_price": 162.54
+    },
+    {
+     "item_no": "FB-260",
+     "description": "Return filter 160 l/min, type A",
+     "quantity": 20,
+     "unit_price": 47.09
+    }
+   ]
+  },
+  "expected": {
+   "decision": "needs_review",
+   "issues": [
+    "UNKNOWN_CUSTOMER"
+   ],
+   "details": [
+    "The customer is not in ERP. Create the customer first."
+   ],
+   "total_eur": 4192.6
+  }
+ },
+ {
+  "file": "order_30.pdf",
+  "language": "EN",
+  "order": {
+   "customer_name": "Quadramach GmbH",
+   "customer_vat": "DE387905582",
+   "customer_order_no": "B20869",
+   "order_date": "2026-12-30",
+   "requested_date": "2027-02-05",
+   "lines": [
+    {
+     "item_no": "68.5004.061",
+     "description": "Power unit 2 kW, type A",
+     "quantity": 3,
+     "unit_price": 1623.44
+    },
+    {
+     "item_no": "MB-290",
+     "description": "Manifold block 4 port, type D",
+     "quantity": 20,
+     "unit_price": 258.21
+    }
+   ]
+  },
+  "expected": {
+   "decision": "ready_for_approval",
+   "issues": [],
+   "details": [],
+   "total_eur": 10034.52
+  }
+ },
+ {
+  "file": "order_31.pdf",
+  "language": "SK",
+  "order": {
+   "customer_name": "Kovopress s.r.o.",
+   "customer_vat": "SK978596163",
+   "customer_order_no": "4570637",
+   "order_date": "2027-01-04",
+   "requested_date": "2027-02-15",
+   "lines": [
+    {
+     "item_no": "HC-210",
+     "description": "Hydraulic cylinder 40 mm, type B",
+     "quantity": 40,
+     "unit_price": 363.18
+    }
+   ]
+  },
+  "expected": {
+   "decision": "ready_for_approval",
+   "issues": [],
+   "details": [],
+   "total_eur": 14527.2
+  }
+ },
+ {
+  "file": "order_32.pdf",
+  "language": "DE",
+  "order": {
+   "customer_name": "Metallift GmbH",
+   "customer_vat": "DE159041618",
+   "customer_order_no": "4552363",
+   "order_date": "2026-12-30",
+   "requested_date": "2027-02-15",
+   "lines": [
+    {
+     "item_no": "DV-340",
+     "description": "Directional valve 16 NG, type C",
+     "quantity": 263,
+     "unit_price": 183.53
+    }
+   ]
+  },
+  "expected": {
+   "decision": "needs_review",
+   "issues": [
+    "CREDIT_LIMIT"
+   ],
+   "details": [
+    "Open balance 18147.06 EUR plus this order is over the credit limit of 60000.00 EUR."
+   ],
+   "total_eur": 48268.39
+  }
+ },
+ {
+  "file": "order_33.pdf",
+  "language": "EN",
+  "order": {
+   "customer_name": "Dunavmach s.r.o.",
+   "customer_vat": "CZ600569257",
+   "customer_order_no": "PO-38021",
+   "order_date": "2027-01-01",
+   "requested_date": "2027-01-28",
+   "lines": [
+    {
+     "item_no": "GP-210",
+     "description": "Gear pump 14 cm3, type B",
+     "quantity": 30,
+     "unit_price": 108.19
+    },
+    {
+     "item_no": "FB-240",
+     "description": "Return filter 60 l/min, type E",
+     "quantity": 30,
+     "unit_price": 82.29
+    }
+   ]
+  },
+  "expected": {
+   "decision": "needs_review",
+   "issues": [
+    "DATE_NOT_POSSIBLE",
+    "DATE_NOT_POSSIBLE"
+   ],
+   "details": [
+    "GP-210: 22 of 30 pcs by 2027-01-28, full quantity: 2027-02-04.",
+    "FB-240: 10 of 30 pcs by 2027-01-28, full quantity: 2027-02-04."
+   ],
+   "total_eur": 5714.4
+  }
+ },
+ {
+  "file": "order_34.pdf",
+  "language": "EN",
+  "order": {
+   "customer_name": "Kovotek GmbH",
+   "customer_vat": "DE909670535",
+   "customer_order_no": "OBJ-99096",
+   "order_date": "2026-12-30",
+   "requested_date": "2027-02-10",
+   "lines": [
+    {
+     "item_no": "96.1135.052",
+     "description": "Manifold block 8 port, type D",
+     "quantity": 25,
+     "unit_price": 134.11
+    },
+    {
+     "item_no": "DV-420",
+     "description": "Directional valve 16 NG, type E",
+     "quantity": 10,
+     "unit_price": 147.86
+    }
+   ]
+  },
+  "expected": {
+   "decision": "ready_for_approval",
+   "issues": [],
+   "details": [],
+   "total_eur": 4831.35
+  }
+ },
+ {
+  "file": "order_35.pdf",
+  "language": "SK",
+  "order": {
+   "customer_name": "Agromach s.r.o.",
+   "customer_vat": "SK997021281",
+   "customer_order_no": "4575931",
+   "order_date": "2027-01-04",
+   "requested_date": "2027-02-08",
+   "lines": [
+    {
+     "item_no": "47.1768.039",
+     "description": "Hydraulic cylinder 40 mm, type D",
+     "quantity": 10,
+     "unit_price": 185.91
+    },
+    {
+     "item_no": "FB-360",
+     "description": "Return filter 60 l/min, type E",
+     "quantity": 30,
+     "unit_price": 57.86
+    },
+    {
+     "item_no": "GP-210",
+     "description": "Gear pump 14 cm3, type B",
+     "quantity": 15,
+     "unit_price": 102.78
+    }
+   ]
+  },
+  "expected": {
+   "decision": "ready_for_approval",
+   "issues": [],
+   "details": [],
+   "total_eur": 5136.6
+  }
+ },
+ {
+  "file": "order_36.pdf",
+  "language": "EN",
+  "order": {
+   "customer_name": "Agropress Kft.",
+   "customer_vat": "HU708361838",
+   "customer_order_no": "OBJ-79379",
+   "order_date": "2027-01-04",
+   "requested_date": "2027-01-29",
+   "lines": [
+    {
+     "item_no": "53.5043.012",
+     "description": "Gear pump 32 cm3, type E",
+     "quantity": 15,
+     "unit_price": 207.38
+    },
+    {
+     "item_no": "DV-440",
+     "description": "Directional valve 6 NG, type A",
+     "quantity": 15,
+     "unit_price": 156.08
+    }
+   ]
+  },
+  "expected": {
+   "decision": "needs_review",
+   "issues": [
+    "CUSTOMER_BLOCKED"
+   ],
+   "details": [
+    "The customer is blocked in ERP."
+   ],
+   "total_eur": 5451.9
+  }
+ },
+ {
+  "file": "order_37.pdf",
+  "language": "EN",
+  "order": {
+   "customer_name": "Elbalift s.r.o.",
+   "customer_vat": "CZ659556181",
+   "customer_order_no": "4558669",
+   "order_date": "2027-01-04",
+   "requested_date": "2027-02-10",
+   "lines": [
+    {
+     "item_no": "PU-370",
+     "description": "Power unit 15 kW, type F",
+     "quantity": 2,
+     "unit_price": 1546.84
+    }
+   ]
+  },
+  "expected": {
+   "decision": "ready_for_approval",
+   "issues": [],
+   "details": [],
+   "total_eur": 3093.68
+  }
+ },
+ {
+  "file": "order_38.pdf",
+  "language": "EN",
+  "order": {
+   "customer_name": "Oravatek GmbH",
+   "customer_vat": "DE262066658",
+   "customer_order_no": "4553379",
+   "order_date": "2027-01-01",
+   "requested_date": "2027-01-07",
+   "lines": [
+    {
+     "item_no": "DV-370",
+     "description": "Directional valve 10 NG, type F",
+     "quantity": 25,
+     "unit_price": 234.22
+    }
+   ]
+  },
+  "expected": {
+   "decision": "ready_for_approval",
+   "issues": [],
+   "details": [],
+   "total_eur": 5855.5
+  }
+ },
+ {
+  "file": "order_39.pdf",
+  "language": "DE",
+  "order": {
+   "customer_name": "Agrolift GmbH",
+   "customer_vat": "DE238181161",
+   "customer_order_no": "OBJ-32359",
+   "order_date": "2026-12-31",
+   "requested_date": "2027-03-04",
+   "lines": [
+    {
+     "item_no": "60.3388.106",
+     "description": "Return filter 110 l/min, type B",
+     "quantity": 10,
+     "unit_price": 67.69
+    },
+    {
+     "item_no": "DV-220",
+     "description": "Directional valve 16 NG, type C",
+     "quantity": 20,
+     "unit_price": 125.81
+    }
+   ]
+  },
+  "expected": {
+   "decision": "ready_for_approval",
+   "issues": [],
+   "details": [],
+   "total_eur": 3193.1
+  }
+ },
+ {
+  "file": "order_40.pdf",
+  "language": "SK",
+  "order": {
+   "customer_name": "Ferrostroj s.r.o.",
+   "customer_vat": "SK560561278",
+   "customer_order_no": "OBJ-59015",
+   "order_date": "2027-01-04",
+   "requested_date": "2027-02-11",
+   "lines": [
+    {
+     "item_no": "99.7505.001",
+     "description": "Power unit 2 kW, type A",
+     "quantity": 2,
+     "unit_price": 1317.0
+    },
+    {
+     "item_no": "HC-210",
+     "description": "Hydraulic cylinder 40 mm, type B",
+     "quantity": 40,
+     "unit_price": 334.13
+    }
+   ]
+  },
+  "expected": {
+   "decision": "ready_for_approval",
+   "issues": [],
+   "details": [],
+   "total_eur": 15999.2
+  }
+ }
+]

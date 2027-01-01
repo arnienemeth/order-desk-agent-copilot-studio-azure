@@ -1,0 +1,205 @@
+[
+ {
+  "file": "supplier_01.txt",
+  "type": "delay",
+  "po_no": "PO-26-0385",
+  "material": "M-1273",
+  "new_date": "2027-02-10",
+  "newly_late": 5,
+  "orders": [
+   {
+    "order_no": "SO-26-02949",
+    "customer": "Rheinagrar GmbH",
+    "days_late": 16
+   },
+   {
+    "order_no": "SO-26-02923",
+    "customer": "Dunavmach s.r.o.",
+    "days_late": 17
+   },
+   {
+    "order_no": "SO-26-02887",
+    "customer": "Loremmach s.r.o.",
+    "days_late": 15
+   },
+   {
+    "order_no": "SO-26-02827",
+    "customer": "Juratek GmbH",
+    "days_late": 14
+   },
+   {
+    "order_no": "SO-26-02821",
+    "customer": "Nordictek s.r.o.",
+    "days_late": 3
+   }
+  ]
+ },
+ {
+  "file": "supplier_02.txt",
+  "type": "delay",
+  "po_no": "PO-26-0400",
+  "material": "M-1302",
+  "new_date": "2027-02-17",
+  "newly_late": 4,
+  "orders": [
+   {
+    "order_no": "SO-26-02827",
+    "customer": "Juratek GmbH",
+    "days_late": 16
+   },
+   {
+    "order_no": "SO-26-02876",
+    "customer": "Rheinstroj s.r.o.",
+    "days_late": 15
+   },
+   {
+    "order_no": "SO-26-02974",
+    "customer": "Ferrostroj s.r.o.",
+    "days_late": 14
+   },
+   {
+    "order_no": "SO-26-02848",
+    "customer": "Slaviapress GmbH",
+    "days_late": 10
+   }
+  ]
+ },
+ {
+  "file": "supplier_03.txt",
+  "type": "delay",
+  "po_no": "PO-26-0395",
+  "material": "M-1033",
+  "new_date": "2027-02-15",
+  "newly_late": 3,
+  "orders": [
+   {
+    "order_no": "SO-26-02832",
+    "customer": "Pannonstroj GmbH",
+    "days_late": 19
+   },
+   {
+    "order_no": "SO-26-02911",
+    "customer": "Quadratek s.r.o.",
+    "days_late": 13
+   },
+   {
+    "order_no": "SO-26-02860",
+    "customer": "Juratek GmbH",
+    "days_late": 7
+   }
+  ]
+ },
+ {
+  "file": "supplier_04.txt",
+  "type": "delay",
+  "po_no": "PO-26-0371",
+  "material": "M-1383",
+  "new_date": "2027-02-02",
+  "newly_late": 3,
+  "orders": [
+   {
+    "order_no": "SO-26-02916",
+    "customer": "Pannonlift GmbH",
+    "days_late": 11
+   },
+   {
+    "order_no": "SO-26-02882",
+    "customer": "Quadrapress s.r.o.",
+    "days_late": 3
+   },
+   {
+    "order_no": "SO-26-02884",
+    "customer": "Kovopress s.r.o.",
+    "days_late": 2
+   }
+  ]
+ },
+ {
+  "file": "supplier_05.txt",
+  "type": "delay",
+  "po_no": "PO-26-0351",
+  "material": "M-1193",
+  "new_date": "2027-01-29",
+  "newly_late": 3,
+  "orders": [
+   {
+    "order_no": "SO-26-02930",
+    "customer": "Rheinagrar GmbH",
+    "days_late": 14
+   },
+   {
+    "order_no": "SO-26-02967",
+    "customer": "Pannontek s.r.o.",
+    "days_late": 11
+   },
+   {
+    "order_no": "SO-26-02838",
+    "customer": "Pannontek s.r.o.",
+    "days_late": 1
+   }
+  ]
+ },
+ {
+  "file": "supplier_06.txt",
+  "type": "delay_no_effect",
+  "po_no": "PO-26-0359",
+  "material": "M-1001",
+  "new_date": "2027-02-01",
+  "newly_late": 0,
+  "orders": []
+ },
+ {
+  "file": "supplier_07.txt",
+  "type": "delay_no_effect",
+  "po_no": "PO-26-0404",
+  "material": "M-1051",
+  "new_date": "2027-02-19",
+  "newly_late": 0,
+  "orders": []
+ },
+ {
+  "file": "supplier_08.txt",
+  "type": "confirmation",
+  "po_no": "PO-26-0398",
+  "material": "M-1076",
+  "new_date": null,
+  "newly_late": 0,
+  "orders": []
+ },
+ {
+  "file": "supplier_09.txt",
+  "type": "confirmation",
+  "po_no": "PO-26-0415",
+  "material": "M-1080",
+  "new_date": null,
+  "newly_late": 0,
+  "orders": []
+ },
+ {
+  "file": "supplier_10.txt",
+  "type": "confirmation",
+  "po_no": "PO-26-0344",
+  "material": "M-1081",
+  "new_date": null,
+  "newly_late": 0,
+  "orders": []
+ },
+ {
+  "file": "supplier_11.txt",
+  "type": "confirmation",
+  "po_no": "PO-26-0360",
+  "material": "M-1087",
+  "new_date": null,
+  "newly_late": 0,
+  "orders": []
+ },
+ {
+  "file": "supplier_12.txt",
+  "type": "unknown_po",
+  "po_no": "PO-26-0999",
+  "material": "M-1001",
+  "new_date": "2027-02-10",
+  "newly_late": 0,
+  "orders": []
+ }
+]

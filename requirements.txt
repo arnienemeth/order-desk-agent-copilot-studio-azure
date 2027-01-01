@@ -1,0 +1,4 @@
+duckdb
+sqlglot
+reportlab
+pypdf

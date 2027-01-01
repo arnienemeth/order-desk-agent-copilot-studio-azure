@@ -1,0 +1,6 @@
+.env
+solution_private/
+_to_delete/
+__pycache__/
+.venv/
+*.pyc
